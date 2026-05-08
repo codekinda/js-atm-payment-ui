@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ATM Payment UI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <div class="payment-card">
+
+    <div class="top">
+      <h2>ATM Payment</h2>
+      <div class="chip"></div>
+    </div>
+
+    <div class="card-number" id="preview">
+      **** **** **** 1234
+    </div>
+
+    <div class="details">
+      <div>
+        <small>Card Holder</small>
+        <p><u>Code Kinda</u></p>
+      </div>
+
+      <div>
+        <small>Expires</small>
+        <p>12/28</p>
+      </div>
+    </div>
+
+    <div class="input-group">
+      <label>Card Number</label>
+      <input type="text" id="cardInput"
+        placeholder="1234 5678 9012 3456"
+        maxlength="19">
+    </div>
+
+    <div class="row">
+
+      <div class="input-group" style="flex:1;">
+        <label>Expiry</label>
+       <input type="text" id="expiry" placeholder="MM/YY" maxlength="5">
+      </div>
+
+      <div class="input-group" style="flex:1;">
+        <label>CVV</label>
+        <input type="password" maxlength="3" placeholder="123">
+      </div>
+
+    </div>
+
+    <div class="input-group">
+      <label>Amount</label>
+      <input type="number" id="amount" placeholder="$100">
+    </div>
+
+    <button class="pay-btn" onclick="payNow()">
+      Pay Now
+    </button>
+
+    <div class="message" id="message"></div>
+
+  </div>
+</body>
+</html>
